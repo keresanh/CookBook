@@ -1,0 +1,30 @@
+:host {
+  display: inline-block;
+  font-family: inherit;
+}
+.stars-container {
+  display: flex;
+  gap: 6px;
+  user-select: none;
+}
+.star-item {
+  font-size: 26px;
+  color: #d1c7bd;
+  cursor: pointer;
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+.star-item:hover {
+  transform: scale(1.2);
+}
+.star-item.active {
+  color: #d98a29; 
+}
+.star-item.hovered {
+  color: #eca652;
+}
+:host([readonly]) .star-item {
+  cursor: default;
+}
+:host([readonly]) .star-item:hover {
+  transform: none;
+}
